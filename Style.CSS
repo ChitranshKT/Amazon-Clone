@@ -27,7 +27,7 @@
 
 .Logo
 {
-    background-image: url("Logo.png");
+    background-image: url("Image/Logo.png");
     background-size: cover;
     height: 30.53333px;
     width: 100px;
@@ -322,7 +322,7 @@
 {
     height: 400px;
     width: 100%;
-    background-image: url("TopOfBody.jpg");
+    background-image: url("Image/TopOfBody.jpg");
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -551,7 +551,7 @@ a
 
 .Foot-Logo
 {
-    background-image: url('Logo.png');
+    background-image: url('Image/Logo.png');
     height: 32.06px;
     width: 105px;
     background-size: cover;
